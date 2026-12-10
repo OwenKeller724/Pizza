@@ -1,0 +1,519 @@
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+  background-image: url(brickwall.png)
+}
+.tinos-regular {
+  font-family: "Tinos", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tinos-bold {
+  font-family: "Tinos", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.tinos-regular-italic {
+  font-family: "Tinos", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.tinos-bold-italic {
+  font-family: "Tinos", serif;
+  font-weight: 700;
+  font-style: italic;
+}
+.lobster-regular {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.rectangle{
+    width: 1530px;
+    height: 80px;
+    background-color: black;
+    position: relative;
+    z-index: 10;
+}
+p{
+  font-family: "Tinos", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.pizza-menu{
+    width: 600px;
+    height: 800px;
+    z-index: 100;
+    position: relative;
+    right: -300px;
+    top: 400px
+}
+.salad-menu{
+    width: 1000px;
+    height: 800px;
+    z-index: 2;
+    position: relative; 
+    top:870px;
+    right:-300px;
+}
+.app-menu{
+    width: 1000px;
+    height: 800px;
+    z-index: 1;
+    position: relative;   
+    right:-300px;
+    top: 1340px;
+}
+.pizza-place-top {
+    position: absolute;
+    top: -12px;
+    left: 8px;
+    z-index: 10;
+}
+
+.pizza-place-top img {
+    width: 1530px;
+    height: 150px;
+    display: block;
+}
+.column img{
+    width: 120px;
+    height:1328px;
+    position: relative;
+    z-index:10;
+    top:-2000px;
+    right: -150px;
+    transform: scaleY(2.837);
+    transform-origin: top;
+}
+.column-2 img{
+    width: 120px;
+    height:1325px;
+    position: relative;
+    z-index:10;
+    transform: rotate(180deg);
+    top:-3332px;
+    right:-1095px;
+      transform: scaleY(2.842);
+    transform-origin: top;
+}
+.pizza-gif{
+    height: 1000px;
+    position: relative;
+}
+.pizza-gif img{
+    width: 1500px;
+    height: 1000px;
+    top: -200px;
+    position: absolute;
+    z-index: 5;
+    right:-26px;
+}
+.rectangle-bottom{
+    width: 1530px;
+    height: 80px;
+    background-color: wheat;
+    position: relative;
+    z-index: 10;
+    top:-5350px;
+    right:-31px;
+}
+.facebook img{
+    width: 60px;
+    height: 60px;
+    position: relative;
+    z-index: 1000000000;
+    opacity: 50%;
+    top: -284px;
+    align-content: right;
+}
+.instagram img{
+    width: 60px;
+    height: 60px;
+    position: relative;
+    z-index: 100;
+    opacity: 50%;
+    top: -284px;
+}
+.twitter img{
+    width: 60px;
+    height: 60px;
+    position: relative;
+    z-index: 100;
+    opacity: 50%;
+    top: -284px;
+}
+  .fifty-ad{
+    width: 2000px;
+    height: 300px;
+    position: relative;
+    z-index: 100;
+    top: -5530px;
+    right:-120px;
+
+}
+.follow img{
+    max-width: 1000px;
+    max-height: 1000px;
+    width: auto;
+    height: 100%;
+    position: relative;
+    z-index: 100;
+    item-align: center;
+    top: -284px;
+}
+.mitch img{
+    width: 460px;
+    height: 300px;
+    position: relative;
+    z-index: 100;
+}
+.top-line img{
+    width: 1530px;
+    height: 10px;
+    position: relative;
+    z-index: 100;
+}
+.bottom-line{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    align-items: center;
+    height: 100%;
+}
+.bottom-line-item{
+    z-index: 100;
+}
+.follow{
+    grid-column: 1;
+}
+.social-links{
+    grid-column: 2;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.pizza-button{
+    width: 250px;
+    height: 100px;
+    position: relative;
+    z-index: 100;
+    top:-5195px;
+    right:-173px;
+    border-radius: 5px;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    background-color: wheat;
+    background-image:url(paper.png);
+}
+.salad-button{
+    width: 250px;
+    height: 100px;
+    position: relative;
+    z-index: 100;
+    top:-5299px;
+    right:-510px;
+    border-radius: 5px;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    background-color: wheat;
+    background-image:url(paper.png);
+}
+.app-button{
+    width: 250px;
+    height: 100px;
+    position: relative;
+    z-index: 100;
+    top:-5401px;
+    right:-840px;
+    border-radius: 5px;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    background-color: wheat;
+    background-image:url(paper.png);
+}
+.about-us-retangle{
+    width: 850px;
+    height: 600px;
+    position: relative;
+    z-index: 100;
+    right:-30px;
+    top:-1570px;
+    background-color: wheat;
+    border-radius: 5px;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    background-image: url(paper.png);
+    transform: scaleY(.88);
+    transform-origin: bottom;
+}
+.history{
+    width: 850px;
+    height: 100px;
+    position: relative;
+    z-index: 100;
+    right:-45px;
+    top:-2100px;
+    font-family: "Tinos", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+.history-text{
+    width: 850px;
+    height: 800px;
+    position: relative;
+    z-index: 100;
+    right:-45px;
+    top:-2175px;
+    font-family: "Tinos", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.history-text-1{
+    top:-4660px;
+}
+.history-text-2{
+    top:-4660px;
+}
+.history-text-3{
+    top:-4660px;
+}
+.history-text-4{
+    top:-4660px;
+}
+.history-text-5{
+    top:-4660px;
+}
+.history-text-6{
+    top:-4660px;
+}
+.history-text-7{
+    top:-4660px;
+}
+.history-text-8{
+    top:-4660px;
+}
+.history-text-9{
+    top:-4660px;
+}
+.history-text-10{
+    top:-4660px;
+}
+.history-text-11{
+    top:-4660px;
+}
+.Menu-Button img{
+    width: 180px;
+    height: 45px;
+    position: relative;
+    z-index: 100;
+    top:-8395px;
+    right:-625px;
+}
+.about-us-button img{
+    width: 200px;
+    height: 45px;
+    position: relative;
+    z-index: 101;
+    top:-8440px;
+    right:-870px;
+}
+.contact-us-button img{
+    width: 200px;
+    height: 45px;
+    position: relative;
+    z-index: 102;
+    top:-8493px;
+    right:-1140px;
+}
+.phone-rectangle{
+    width: 585px;
+    height: 60px;
+    position: relative;
+    z-index: 100;
+    right:-912px;
+    top:-3205px;
+    background-color: wheat;
+    border-radius: 5px;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    background-image:url(paper.png);
+}
+.phone-number{
+font-family: "Tinos", serif;
+    font-weight: 700;
+        font-style: normal;
+position: relative;
+left:1018px;
+top:-3277px;
+z-index:1000;
+}
+.google-maps{
+    position:relative;
+    left:915px;
+    top:-3270px;
+}
+iframe{
+    width:584px
+}
+.hours-rectangle{
+    width: 585px;
+    height: 130px;
+    position: relative;
+    z-index: 100;
+    right:-912px;
+    top:-3255px;
+    background-color: wheat;
+    border-radius: 5px;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    background-image: url(paper.png);
+}
+.hours{
+    width: 575px;
+    position: relative;
+    right:-925px;
+    top:-3395px;
+    z-index:100;
+    font-family: "Tinos", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+ul{
+    font-family: "Tinos", serif;
+    font-weight: 400;
+    font-style: normal;
+    list-style: none;
+    position: relative;
+    right:-925px;
+    top:-3400px;
+    z-index: 100;
+}
+.brickwall img{
+    width:1500px;
+    height:3500px;
+}
+.PIZZA img{
+    top:-8050px;
+    right:-225px;
+    z-index: 10000000;
+    position: relative;
+    width:150px;
+    height:60px;
+}
+.SALAD img{
+    top:-8115px;
+    right:-560px;
+    z-index: 10000000;
+    position: relative;
+    width:150px;
+    height:60px;
+}
+.DRINKS img{
+    top:-8178px;
+    right:-888px;
+    z-index: 10000000;
+    position: relative;
+    width:150px;
+    height:60px; 
+}
+.pizza-place-title img{
+    width:450px;
+    height:80px;
+    position: relative;
+    z-index: 100;
+    top:-9610px; 
+    right:-30px;
+}
+#menu{
+    scroll-margin-top:8110px;
+}
+#about-us{
+    scroll-margin-top:1570px;
+}
+.controversy-rectangle{
+    width: 850px;
+    height: 650px;
+    background-color: red;
+    border-radius: 5px;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    position: relative;
+    z-index: 100;
+    right:-912px;
+    top:-3645px;
+}
+.controversy img{
+    width: 600px;
+    height: 600px;
+    z-index: 101;
+    right:-908px;
+    top:-4270px;
+    position: relative;
+}
+.end-content-rectangle{
+    width: 1530px;
+    height: 80px;
+    background-color: wheat;
+    position: relative;
+    z-index: 10;
+    right:-31px;
+    top:-4210px;
+}
+.bar-trivia-1 img{
+    width: 359px;
+    height: 260px;
+    position:relative;
+    right:-30px;
+    top:-5120px;
+}
+.bar-trivia-2 img{
+    width: 359px;
+    height: 500px;
+    position:relative;
+    right:-30px;
+    top:-5090px;
+}
+.bar-trivia img{
+    width: 459px;
+    height: 400px;
+    position:relative;
+    right:-420px;
+    top:-5620px;
+    z-index: 100;
+}
+.frog img{
+     width: 300px;
+    height: 400px;
+    position:relative;
+    right:-30px;
+    top:-5770px;
+    z-index: 100;
+}
+.gofundme{
+     right:-300px;
+    top:-5865px;
+    z-index: 100;
+    position:relative;
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.link{
+      right:-1185px;
+    top:-5912px;
+    z-index: 100;
+    position:relative;
+    margin-bottom: -8000px;
+}
